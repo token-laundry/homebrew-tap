@@ -1,6 +1,6 @@
 cask "fluff" do
-  version "0.7.0"
-  sha256 "d40176de9c283620fb62ac14b35791305050054daf9c2cea83341476dbfc070d"
+  version "0.8.0"
+  sha256 "bc4a4ad38552987a799eec01b3351f564305c16c92026be7a04f29611a90ea9e"
 
   url "https://github.com/token-laundry/fluff/releases/download/v#{version}/Fluff-#{version}.dmg"
   name "Fluff"
@@ -40,7 +40,7 @@ cask "fluff" do
       xattr -dr com.apple.quarantine "#{appdir}/Fluff.app"
 
     To check where the download came from:
-      gh attestation verify Fluff-#{version}.dmg --repo token-laundry/fluff
+      gh attestation verify "$(brew --cache --cask token-laundry/tap/fluff)" --repo token-laundry/fluff
 
     An ad hoc signature has no stable identity, so macOS forgets the Full Disk
     Access grant after every update. Turn it on again in
