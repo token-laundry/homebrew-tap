@@ -1,6 +1,6 @@
 cask "fluff" do
-  version "0.8.0"
-  sha256 "bc4a4ad38552987a799eec01b3351f564305c16c92026be7a04f29611a90ea9e"
+  version "0.9.0"
+  sha256 "bb1b4f978e85f9c8f3bd48b4601954e588ef98190612cbf52a0e827ae0825ef0"
 
   url "https://github.com/token-laundry/fluff/releases/download/v#{version}/Fluff-#{version}.dmg"
   name "Fluff"
